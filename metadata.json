@@ -1,0 +1,6 @@
+{
+  "name": "TIMOCOM Offer Auto-Refresher Extension",
+  "description": "Chrome Extension and simulator to automatically refresh and republish TIMOCOM freight offers at regular intervals by clicking edit and republishing.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
